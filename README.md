@@ -99,6 +99,8 @@ Crafting Intelligent Web Applications from Concept to Deployment.
 
 **Tech Stack:** Next.js, React, Tailwind CSS, Recharts  
 
+🔗 GitHub: https://github.com/Sunrisers25/Drug-Interaction-Checker
+
 ---
 
 ## 🩺 AI-Powered TB Screening System
