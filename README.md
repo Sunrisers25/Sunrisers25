@@ -1,161 +1,36 @@
-<h1 align="center">Hi 👋, I'm Gujjula Naveen Reddy</h1>
-<h3 align="center">AI & ML Student | Full-Stack Developer | AI Enthusiast</h3>
+# Gujjula Naveen Reddy
 
-<p align="center">
-Crafting Intelligent Web Applications from Concept to Deployment.
-</p>
+**AI Engineer · Full-Stack Developer · Product Engineer**  
+Hyderabad, India · Open to internships and collaborations
 
----
+[Portfolio](https://gujjula-naveen-reddy.vercel.app/) · [Résumé](https://gujjula-naveen-reddy.vercel.app/documents/naveen-reddy-resume.pdf) · [LinkedIn](https://linkedin.com/in/gujjula-naveen-reddy) · [Email](mailto:naveenreddy.gujjula3157@gmail.com)
 
-## 🧑‍💻 About Me
+I’m a B.Tech Computer Science (AI & ML) student at Narsimha Reddy Engineering College (2024–2028). I build AI applications and the interfaces that make them usable, from multi-agent scheduling workflows to dashboards that explain model predictions. I also lead student developer events and mentor hackathon teams.
 
-- 🎓 B.Tech AIML Student at **Narsimha Reddy Engineering College (2024–2028)**
-- 💡 Passionate about **AI systems, full-stack development, and intelligent applications**
-- 🤖 Building **AI-powered real-world solutions**
-- 🚀 Interested in **scalable product engineering & system design**
-- 💬 Ask me about **Python, AI/ML, Web Development, APIs**
-- ⚡ Fun fact: I love turning innovative ideas into working products
+## Selected projects
 
----
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **CampusFlow AI** | Coordinates recovery plans for faculty absences, room conflicts, and timetable changes using specialized agents. Built with Python, FastAPI, React, and TypeScript. | [Code](https://github.com/Sunrisers25/CampusFlowAI) · [Demo](https://campus-flow-ai-seven.vercel.app/) |
+| **Heart Disease Risk Intelligence** | Research prototype that pairs cardiovascular risk predictions with SHAP and counterfactual explanations, an API, and an audit log. | [Code](https://github.com/Sunrisers25/heart-disease-risk-intelligence) |
+| **PharmaCare Pro** | Educational drug-interaction dashboard built with Next.js and TypeScript. It uses simulated graph-based logic to present potential interactions. | [Code](https://github.com/Sunrisers25/Drug-Interaction-Checker) · [Demo](https://drug-interaction-checker-pearl.vercel.app/) |
+| **TB Screening System** | Chest X-ray research prototype with DenseNet121 inference, Grad-CAM overlays, and PDF reports. | [Code](https://github.com/Sunrisers25/tb_screening_system) |
+| **AI Motor Claim Estimator** | Hackathon prototype that uses YOLOv8 to detect vehicle damage, applies rules to estimate repair costs, and generates PDF reports. | [Code](https://github.com/Sunrisers25/Motor-Claim-Estimator) |
+| **Tobofu** | Full-stack matchmaking app with profile management, compatibility recommendations, and mutual matching. Built with Next.js, FastAPI, and PostgreSQL. | [Code](https://github.com/Sunrisers25/Tobofu) · [Demo](https://tobofu.vercel.app/) |
 
-## 🛠 Programming Languages
+[Project case studies](https://gujjula-naveen-reddy.vercel.app/#projects)
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c" />
-</p>
+## Technologies
 
----
+- **AI & ML** · Python, scikit-learn, PyTorch, TensorFlow, SHAP, Grad-CAM, YOLOv8, LangChain
+- **Full stack** · TypeScript, React, Next.js, Tailwind CSS, FastAPI, Flask, Node.js
+- **Data & deployment** · PostgreSQL, SQLite, ChromaDB, Vercel, Render, Git
 
-## ⚙️ Tech Stack
+## Leadership and hackathons
 
-### 🌐 Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,react" />
-</p>
+- **CodePulse Club President** at Narsimha Reddy Engineering College. Lead technical events and mentor student developers.
+- **CODESTORM 2K26 Organizing Coordinator.** Coordinated technical teams and participant operations for the national hackathon.
+- **Centle events.** Served as a juror, mentor, and technical sponsorship coordinator at the Tri-City AI-Thon. Mentored participants and helped organize the Summer SaaS Hackathon at BITS Pilani Hyderabad.
+- **Hackathon results.** Top 15 at Avinya 2K25 with PharmaCare Pro and a prize winner at CODESTORM 2K25.
 
----
-
-### 🤖 AI & Machine Learning
-<p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow" />
-</p>
-
-- OpenCV  
-- Scikit-learn  
-- Machine Learning Basics  
-- AI API Integration  
-
----
-
-### 🧰 Tools & Development Environment
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,flask,fastapi" />
-</p>
-
-- Streamlit  
-- Stitch (Google)  
-
----
-
-### 🗄 Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
----
-
-## 📚 Relevant Coursework
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,api" />
-</p>
-
-### 🧠 Core Computer Science
-- Data Structures  
-- Algorithm Basics  
-- System Design  
-
----
-
-### 🤖 Artificial Intelligence
-- Machine Learning  
-- AI Model Integration  
-
----
-
-### 🌐 Development
-- Full Stack Development  
-- API Development  
-
----
-
-# 🚀 Projects
-
-## 🧪 PharmaCare Pro — Drug Interaction Checker & Pharmacy System
-
-- Developed a smart pharmacy system with **drug interaction detection**
-- Built features like **inventory, patient records, and analytics dashboard**
-- Implemented **form validation and UI components**
-
-**Tech Stack:** Next.js, React, Tailwind CSS, Recharts  
-
-🔗 GitHub: https://github.com/Sunrisers25/Drug-Interaction-Checker
-
----
-
-## 🩺 AI-Powered TB Screening System
-
-- Built an AI platform for **disease detection using chest X-rays**
-- Used **ensemble deep learning models (DenseNet121 + ResNet50)**
-- Integrated **Grad-CAM visualization & multilingual reports**
-- Designed **analytics dashboard & role-based access**
-
-**Tech Stack:** React, Flask, PyTorch, SQLite  
-
-🔗 GitHub: https://github.com/Sunrisers25/tb_screening_system  
-
----
-
-# 🏆 Achievements
-
-🥇 **1st Prize — Codestrom 2k25**  
-🏆 **Top 15 / 175 — Avinya 2k25**  
-🚀 **Top 10 / 50 — Nyxora 2k26**  
-
----
-
-# 👨‍💼 Experience & Activities
-
-- Active member of **CodePulse Coding Club**
-- Participated in multiple **hackathons & technical events**
-- Built **AI-integrated full-stack applications**
-- Continuously learning **modern technologies & system design**
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Sunrisers25&show_icons=true&theme=tokyonight" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sunrisers25&theme=tokyonight" />
-</p>
-
----
-
-# 📜 Certifications
-
-- AI & Machine Learning (Self-learning & courses)
-- Web Development (Full Stack)
-- API Integration & Backend Development
-
----
-
-# 📞 Contact
-
-- 📧 Email: naveenreddy.gujjula3157@gmail.com  
-- 💻 GitHub: https://github.com/Sunrisers25  
-- 🔗 LinkedIn: https://www.linkedin.com/in/gujjula-naveen-reddy-351472366  
-
----
-
-⭐ *Always building. Always learning. Always improving.*
+[Leadership experience](https://gujjula-naveen-reddy.vercel.app/#experience) · [Awards and certificates](https://gujjula-naveen-reddy.vercel.app/#achievements)
